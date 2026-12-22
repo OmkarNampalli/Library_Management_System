@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="2c109ae147559b101a3ef8f4726d4368" label="Members" max_length="40" name="x_2059749_librar_0_members" type="collection">
+        <element label="Membership End Date" max_length="40" name="membership_end_date" type="glide_date"/>
+        <element choice="3" label="Membership Status" max_length="40" name="membership_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Expired" sequence="1" value="expired"/>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+            </choice>
+        </element>
+        <element label="Member Name" max_length="32" name="member_name" reference="sys_user" type="reference"/>
+        <element choice="3" label="Membership Type" max_length="40" name="membership_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Student" sequence="1" value="student"/>
+                <element inactive_on_update="false" label="General" sequence="0" value="general"/>
+                <element inactive_on_update="false" label="Staff" sequence="2" value="staff"/>
+            </choice>
+        </element>
+        <element label="Membership Start Date" max_length="40" name="membership_start_date" type="glide_date"/>
+        <element choice="1" label="Membership Plan" max_length="40" name="membership_plan" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="1 Year" sequence="2" value="year"/>
+                <element inactive_on_update="false" label="6 Months" sequence="1" value="months_6"/>
+                <element inactive_on_update="false" label="3 Months" sequence="0" value="months_3"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <index name="index">
+            <element name="member_name"/>
+        </index>
+    </element>
+</database>

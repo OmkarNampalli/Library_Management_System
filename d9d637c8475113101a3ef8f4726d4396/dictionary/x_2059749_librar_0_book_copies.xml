@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b2ae6894471913101a3ef8f4726d4398" label="Book Copies" max_length="40" name="x_2059749_librar_0_book_copies" type="collection">
+        <element label="Shelf location" max_length="50" name="shelf_location" type="string"/>
+        <element choice="1" label="Book condition" max_length="255" name="book_condition" type="choice">
+            <choice/>
+        </element>
+        <element label="Book" max_length="32" name="book" reference="x_2059749_librar_0_books" type="reference"/>
+        <element label="Purchase date" max_length="40" name="purchase_date" type="glide_date"/>
+        <element choice="3" label="Copy status" max_length="255" name="copy_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Issued" sequence="1" value="issued"/>
+                <element inactive_on_update="false" label="Available" sequence="0" value="available"/>
+            </choice>
+        </element>
+        <element display="true" label="Copy ID" max_length="40" name="copy_id" type="string"/>
+        <index name="index">
+            <element name="book"/>
+        </index>
+    </element>
+</database>

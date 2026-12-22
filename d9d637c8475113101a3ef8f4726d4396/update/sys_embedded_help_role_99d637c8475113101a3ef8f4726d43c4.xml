@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>100</order>
+        <role display_value="x_2059749_librar_0.library manager" name="x_2059749_librar_0.library manager">51d637c8475113101a3ef8f4726d43c2</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 06:40:22</sys_created_on>
+        <sys_id>99d637c8475113101a3ef8f4726d43c4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>51d637c8475113101a3ef8f4726d43c2</sys_name>
+        <sys_package display_value="Library Management System" source="x_2059749_librar_0">d9d637c8475113101a3ef8f4726d4396</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Library Management System">d9d637c8475113101a3ef8f4726d4396</sys_scope>
+        <sys_update_name>sys_embedded_help_role_99d637c8475113101a3ef8f4726d43c4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 06:40:22</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

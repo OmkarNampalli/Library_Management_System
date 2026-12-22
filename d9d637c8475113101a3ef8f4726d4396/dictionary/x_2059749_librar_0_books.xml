@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="d00b33c0479113101a3ef8f4726d430d" label="Books" max_length="40" name="x_2059749_librar_0_books" type="collection">
+        <element label="Language" max_length="40" name="language" type="string"/>
+        <element choice="1" label="Category" mandatory="true" max_length="40" name="category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Technology" sequence="4" value="Technology"/>
+                <element inactive_on_update="false" label="Science" sequence="3" value="Science"/>
+                <element inactive_on_update="false" label="Non-fiction" sequence="2" value="Non-fiction"/>
+                <element inactive_on_update="false" label="Fiction" sequence="0" value="Fiction"/>
+                <element inactive_on_update="false" label="History" sequence="1" value="History"/>
+            </choice>
+        </element>
+        <element label="ISBN" mandatory="true" max_length="20" name="isbn" type="string" unique="true"/>
+        <element label="Description" max_length="4000" name="description" type="string"/>
+        <element label="Author" mandatory="true" max_length="100" name="author" type="string"/>
+        <element display="true" label="Book Title" mandatory="true" max_length="40" name="book_title" type="string"/>
+        <element label="Edition" max_length="40" name="edition" type="string"/>
+        <element label="Publication Year" max_length="40" name="publication_year" type="integer"/>
+        <element label="Publisher" max_length="100" name="publisher" type="string"/>
+        <index name="index" unique="true">
+            <element name="isbn"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="bef9422947159b101a3ef8f4726d43b3" label="Book Loans" max_length="40" name="x_2059749_librar_0_book_loans" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Remarks" max_length="40" name="remarks" type="string"/>
+        <element choice="3" label="Loan Status" max_length="255" name="loan_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Lost" sequence="2" value="lost"/>
+                <element inactive_on_update="false" label="Returned" sequence="1" value="returned"/>
+                <element inactive_on_update="false" label="Issued" sequence="0" value="issued"/>
+            </choice>
+        </element>
+        <element label="Fine Amount" max_length="38" name="fine_amount" type="decimal"/>
+        <element label="Issue Date" max_length="40" name="issue_date" type="glide_date"/>
+        <element label="Book" max_length="40" name="book" type="string"/>
+        <element label="Member" max_length="32" name="member" reference="x_2059749_librar_0_members" type="reference"/>
+        <element label="Due Date" max_length="40" name="due_date" type="glide_date"/>
+        <element label="Book Copy" max_length="32" name="book_copy" reference="x_2059749_librar_0_book_copies" type="reference"/>
+        <element label="Return Date" max_length="40" name="return_date" type="glide_date"/>
+        <index name="index">
+            <element name="book_copy"/>
+        </index>
+        <index name="index2">
+            <element name="member"/>
+        </index>
+    </element>
+</database>
